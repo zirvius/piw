@@ -1,0 +1,11 @@
+{
+  "name": "piw",
+  "version": "1.0.0",
+  "description": "testing",
+  "main": "index.js",
+  "bin": {
+    "anjay": "./index.js"
+  },
+  "author": "rawr",
+  "license": "MIT"
+}
